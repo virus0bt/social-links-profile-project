@@ -31,8 +31,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://github.com/virus0bt/social-links-profile-project)
-- Live Site URL: [Add live site URL here](https://virus0bt.github.io/social-links-profile-project/)
+- Solution URL: [https://github.com/virus0bt/social-links-profile-project]
+- Live Site URL: [https://virus0bt.github.io/social-links-profile-project/]
 
 ## My process
 
@@ -65,7 +65,7 @@ I plan to spend more time on learning and comparing Flexbox and Grid, to feel co
 ## Author
 
 - Website - [Not yet]()
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/virus0bt)
+- Frontend Mentor - [@virus0bt](https://www.frontendmentor.io/profile/virus0bt)
 
 ## Acknowledgments
 
