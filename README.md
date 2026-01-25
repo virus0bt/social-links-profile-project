@@ -49,6 +49,7 @@ Users should be able to:
 - How to use BEM class names.
 - Usage of CSS custom properties.
 - How to work with Figma Prototypes and Design System, creating classes for presets.
+- How to use lists for navigation.
 
 ### Continued development
 
