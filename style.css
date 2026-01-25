@@ -153,7 +153,8 @@ body {
     background-color 300ms ease-in-out,
     color 300ms ease-in-out;
 
-  &:hover {
+  &:hover,
+  :focus {
     background-color: var(--color-bg-link-hover);
     color: var(--color-text-link);
   }
