@@ -1,0 +1,176 @@
+@font-face {
+  font-family: "Inter Variable";
+  src: url(./assets/fonts/Inter-VariableFont_slnt\,wght.ttf);
+  font-weight: 400 700;
+  font-style: normal;
+}
+
+/* || RESET */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* || VARIABLES */
+
+:root {
+  /* FONTS */
+
+  --fs-11: calc(11 / 16 * 1rem);
+  --fs-14: calc(14 / 16 * 1rem);
+  --fs-24: calc(24 / 16 * 1rem);
+
+  --font-default: var(--fs-14);
+  --font-heading: var(--fs-24);
+  --font-location: var(--fs-14);
+  --font-description: var(--fs-14);
+  --font-button: var(--fs-14);
+  --font-attribution: var(--fs-11);
+
+  --text-weight-regular: 400;
+  --text-weight-semi-bold: 600;
+  --text-weight-bold: 700;
+
+  /* COLORS */
+
+  --c-grey-900: hsl(0, 0%, 8%);
+  --c-grey-800: hsl(0, 0%, 12%);
+  --c-grey-700: hsl(0, 0%, 20%);
+  --c-green: hsl(75, 94%, 57%);
+  --c-white: hsl(0, 0%, 100%);
+  --c-blue-light: hsl(207, 87%, 53%);
+
+  --color-bg: var(--c-grey-900);
+  --color-bg-card: var(--c-grey-800);
+  --color-bg-link: var(--c-grey-700);
+  --color-bg-link-hover: var(--c-green);
+  --color-text-main: var(--c-white);
+  --color-text-location: var(--c-green);
+  --color-text-link: var(--c-grey-700);
+  --color-attribution-link: var(--c-blue-light);
+
+  /* SPACINGS */
+
+  --sp-50: calc(4 / 16 * 1rem);
+  --sp-100: calc(8 / 16 * 1rem);
+  --sp-150: calc(12 / 16 * 1rem);
+  --sp-200: calc(16 / 16 * 1rem);
+  --sp-300: calc(24 / 16 * 1rem);
+  --sp-500: calc(40 / 16 * 1rem);
+}
+
+/* || GENERAL STYLES */
+
+html {
+  font-family: "Inter Variable", sans-serif;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+body {
+  background-color: var(--color-bg);
+  min-height: 100vh;
+}
+
+.text-preset-1 {
+  font-size: var(--fs-24);
+  font-weight: var(--text-weight-semi-bold);
+}
+
+.text-preset-2 {
+  font-size: var(--fs-14);
+  font-weight: var(--text-weight-regular);
+}
+
+.text-preset-3 {
+  font-size: var(--fs-14);
+  font-weight: var(--text-weight-bold);
+}
+
+/* || BLOCKS */
+
+.socials {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card {
+  width: clamp(20.44rem, 14.5vw + 17.04rem, 24rem);
+  background-color: var(--color-bg-card);
+  padding: clamp(1.5rem, 4.07vw + 0.55rem, 2.5rem);
+  border-radius: calc(12 / 16 * 1rem);
+}
+.card__header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: var(--sp-300);
+}
+.card__avatar {
+  border-radius: 50%;
+}
+.card__personal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-50);
+}
+.card__name {
+  color: var(--color-text-main);
+}
+.card__location {
+  color: var(--color-text-location);
+}
+.card__bio {
+  color: var(--color-text-main);
+}
+.card__actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-200);
+  margin-top: var(--sp-300);
+}
+.card__link {
+  display: block;
+  color: var(--color-text-main);
+  background-color: var(--color-bg-link);
+  padding-block: var(--sp-150);
+  text-align: center;
+  border-radius: var(--sp-100);
+  transition:
+    background-color 300ms ease-in-out,
+    color 300ms ease-in-out;
+
+  &:hover,
+  :focus {
+    background-color: var(--color-bg-link-hover);
+    color: var(--color-text-link);
+  }
+}
+
+.attribution {
+  font-size: var(--font-attribution);
+  color: var(--color-text-main);
+  text-align: center;
+}
+.attribution a {
+  color: var(--color-attribution-link);
+  text-decoration: underline;
+  transition: color 200ms ease-in-out;
+
+  &:hover {
+    color: var(--color-bg-link-hover);
+  }
+}
