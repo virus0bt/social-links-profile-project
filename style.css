@@ -26,6 +26,7 @@ a {
 :root {
   /* FONTS */
 
+  --fs-11: calc(11 / 16 * 1rem);
   --fs-14: calc(14 / 16 * 1rem);
   --fs-24: calc(24 / 16 * 1rem);
 
@@ -34,6 +35,7 @@ a {
   --font-location: var(--fs-14);
   --font-description: var(--fs-14);
   --font-button: var(--fs-14);
+  --font-attribution: var(--fs-11);
 
   --text-weight-regular: 400;
   --text-weight-semi-bold: 600;
@@ -46,6 +48,7 @@ a {
   --c-grey-700: hsl(0, 0%, 20%);
   --c-green: hsl(75, 94%, 57%);
   --c-white: hsl(0, 0%, 100%);
+  --c-blue-light: hsl(207, 87%, 53%);
 
   --color-bg: var(--c-grey-900);
   --color-bg-card: var(--c-grey-800);
@@ -54,6 +57,7 @@ a {
   --color-text-main: var(--c-white);
   --color-text-location: var(--c-green);
   --color-text-link: var(--c-grey-700);
+  --color-attribution-link: var(--c-blue-light);
 
   /* SPACINGS */
 
@@ -68,9 +72,7 @@ a {
 /* || GENERAL STYLES */
 
 html {
-  /* font-size: var(--font-default); */
   font-family: "Inter Variable", sans-serif;
-  /* font-weight: var(--text-weight-regular); */
   line-height: 1.5;
   letter-spacing: 0;
 }
@@ -104,9 +106,9 @@ body {
   align-items: center;
 }
 .card {
-  max-width: calc(327 / 16 * 1rem);
+  width: clamp(20.44rem, 14.5vw + 17.04rem, 24rem);
   background-color: var(--color-bg-card);
-  padding: var(--sp-300);
+  padding: clamp(1.5rem, 4.07vw + 0.55rem, 2.5rem);
   border-radius: calc(12 / 16 * 1rem);
 }
 .card__header {
@@ -137,7 +139,6 @@ body {
 .card__actions {
   display: flex;
   flex-direction: column;
-  /* align-items: center; */
   gap: var(--sp-200);
   margin-top: var(--sp-300);
 }
@@ -159,9 +160,16 @@ body {
 }
 
 .attribution {
-  font-size: 11px;
+  font-size: var(--font-attribution);
+  color: var(--color-text-main);
   text-align: center;
 }
 .attribution a {
-  color: hsl(228, 45%, 44%);
+  color: var(--color-attribution-link);
+  text-decoration: underline;
+  transition: color 200ms ease-in-out;
+
+  &:hover {
+    color: var(--color-bg-link-hover);
+  }
 }
