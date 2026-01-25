@@ -31,8 +31,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://github.com/virus0bt/social-links-profile-project)
-- Live Site URL: [Add live site URL here](https://virus0bt.github.io/social-links-profile-project/)
+- Solution URL: [https://github.com/virus0bt/social-links-profile-project]
+- Live Site URL: [https://virus0bt.github.io/social-links-profile-project/]
 
 ## My process
 
